@@ -57,24 +57,6 @@
 ---
 <br>
 
-## `$ cat github-stats.sh`
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=joynob124&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joynob124&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=joynob124&theme=tokyonight&hide_border=true)](https://github.com/joynob124)
-
-</div>
-
----
-<br><br>
-
 ## `$ cat quirks.txt`
 
 ```
